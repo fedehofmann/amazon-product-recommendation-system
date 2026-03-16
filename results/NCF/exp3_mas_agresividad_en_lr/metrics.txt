@@ -1,0 +1,4 @@
+Experiment: exp3_mas_agresividad_en_lr
+Best epoch: 7
+Best val_loss: 0.1245
+Best val_acc: 0.6685

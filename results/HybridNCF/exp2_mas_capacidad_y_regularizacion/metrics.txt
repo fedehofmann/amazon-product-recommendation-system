@@ -1,0 +1,4 @@
+Experiment: exp2_mas_capacidad_y_regularizacion
+Best epoch: 8
+Best val_loss: 0.1113
+Best val_acc: 0.6616

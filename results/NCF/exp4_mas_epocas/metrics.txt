@@ -1,0 +1,4 @@
+Experiment: exp4_mas_epocas
+Best epoch: 22
+Best val_loss: 0.1240
+Best val_acc: 0.6418

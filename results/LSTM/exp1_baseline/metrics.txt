@@ -1,0 +1,4 @@
+Experiment: exp1_baseline
+Best epoch: 3
+Best val_loss: 0.5774
+Best val_acc: 0.8342

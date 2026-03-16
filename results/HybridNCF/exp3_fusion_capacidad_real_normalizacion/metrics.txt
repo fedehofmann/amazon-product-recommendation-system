@@ -1,0 +1,4 @@
+Experiment: exp3_fusion_capacidad_real_normalizacion
+Best epoch: 5
+Best val_loss: 0.1116
+Best val_acc: 0.7129
